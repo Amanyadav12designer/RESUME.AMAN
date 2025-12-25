@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>resume</title>
+    
+
+  </head>
+    
+  <body>
+  <!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Aman Yadav — Front-End Developer Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f1724;
+    --card:#0b1220;
+    --muted:rgba(255,255,255,0.65);
+    --accent:#8be3ff;
+    --white: #ffffff;
+    --glass: rgba(255,255,255,0.04);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html,body{height:100%}
+  body{
+    margin:0;
+    padding:24px;
+    background: linear-gradient(180deg, #071018 0%, #071217 100%);
+    color:var(--white);
+    font-family:Inter, system-ui;
+    -webkit-font-smoothing:antialiased;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    min-height:100vh;
+  }
+
+  .resume {
+    width:100%;
+    max-width:980px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow: 0 20px 60px rgba(2,6,23,0.7);
+    display:grid;
+    grid-template-columns: 320px 1fr;
+    min-height:0;
+  }
+
+  .left {
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    padding:28px 22px;
+    border-right: 1px solid rgba(255,255,255,0.04);
+  }
+
+  .photo {
+    width:100%;
+    height:120px;
+    border-radius:10px;
+    background: linear-gradient(135deg, rgba(139,227,255,0.08), rgba(255,255,255,0.02));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:18px;
+  }
+  .photo .initials {
+    width:72px;height:72px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:22px;background:linear-gradient(90deg,#8be3ff,#7bd1ff);
+    color:#04121a;
+  }
+
+  .contact, .skills, .tools, .education {
+    margin-bottom:20px;
+  }
+  .section-title {
+    font-size:12px;
+    color:var(--muted);
+    letter-spacing:1px;
+    margin-bottom:10px;
+    text-transform:uppercase;
+  }
+  .contact p {
+    margin:6px 0;
+    font-size:14px;
+    color:var(--muted);
+  }
+  .contact a { color:var(--white); text-decoration:none; font-weight:600 }
+
+  .skill { margin-bottom:10px; }
+  .skill .label { display:flex; justify-content:space-between; font-size:13px; color:var(--muted); margin-bottom:6px; }
+  .bar {
+    height:8px;
+    width:100%;
+    background:rgba(255,255,255,0.06);
+    border-radius:999px;
+    overflow:hidden;
+  }
+  .bar > i {
+    display:block;
+    height:100%;
+    background: linear-gradient(90deg,var(--accent), #5ad2ff);
+    border-radius:999px;
+  }
+
+  .tools-list { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip {
+    padding:8px 10px;
+    background: rgba(255,255,255,0.03);
+    border-radius:8px;
+    font-size:13px;
+    color:var(--white);
+  }
+
+  .right {
+    padding:28px 34px;
+    overflow:auto;
+  }
+  .title {
+    font-size:28px;
+    font-weight:800;
+    letter-spacing:-0.02em;
+  }
+  .subtitle {
+    font-size:13px;
+    color:var(--muted);
+    text-transform:uppercase;
+    letter-spacing:1px;
+  }
+
+  .summary {
+    margin:18px 0 20px 0;
+    color:var(--muted);
+    line-height:1.6;
+    background: var(--glass);
+    padding:14px 16px;
+    border-radius:8px;
+  }
+
+  h3 {
+    margin:20px 0 10px 0;
+    font-size:16px;
+    font-weight:700;
+  }
+
+  .job ul { padding-left:18px; color:var(--muted); }
+  .job li { margin-bottom:6px; line-height:1.5; }
+
+  .project { 
+    margin-bottom:14px; 
+    padding:14px;
+    background: rgba(255,255,255,0.02);
+    border-radius:8px;
+    border-left: 3px solid var(--accent);
+  }
+  .project .p-meta { 
+    font-weight:700; 
+    margin-bottom:8px;
+    color: var(--white);
+  }
+  .project p { 
+    margin-bottom:10px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .project-link {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--accent), #5ad2ff);
+    color: #04121a;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 8px;
+  }
+  .project-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(139, 227, 255, 0.3);
+  }
+
+  footer {
+    margin-top:18px;
+    color:var(--muted);
+    font-size:13px;
+  }
+
+  @media (max-width:880px){
+    body {
+      padding: 12px;
+    }
+    .resume { 
+      grid-template-columns: 1fr; 
+      max-width: 100%;
+    }
+    .left { 
+      order:2; 
+      border-right:none; 
+      border-top:1px solid rgba(255,255,255,0.03);
+      padding: 20px;
+    }
+    .right { 
+      order:1; 
+      padding: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<main class="resume">
+
+  <!-- LEFT -->
+  <aside class="left">
+    <div class="photo"><div class="initials">AY</div></div>
+
+    <div class="contact">
+      <div class="section-title">Contact</div>
+      <p><strong>Aman Yadav</strong></p>
+      <p>New Delhi, India</p>
+
+      <p>📞 <a href="tel:+918750429847">+91 87504 29847</a></p>
+      <p>✉️ <a href="mailto:asimyadav857@gmail.com">asimyadav857@gmail.com</a></p>
+
+      <p>LinkedIn: 
+        <a href="https://www.linkedin.com/in/aman-yadav-862892398/" target="_blank">
+        aman-yadav
+        </a>
+      </p>
+
+      <p>GitHub: 
+        <a href="https://github.com/amanyadav12designer" target="_blank">
+          amanyadav12designer
+        </a>
+      </p>
+
+      <p>Portfolio: 
+        <a href="https://www.fiverr.com/s/rEPEX5x" target="_blank">
+          Fiverr Profile
+        </a>
+      </p>
+    </div>
+
+    <div class="skills">
+      <div class="section-title">Technical Skills</div>
+
+      <div class="skill">
+        <div class="label"><span>HTML5 & CSS3</span><span>90%</span></div>
+        <div class="bar"><i style="width:90%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div class="label"><span>JavaScript</span><span>80%</span></div>
+        <div class="bar"><i style="width:80%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div class="label"><span>React</span><span>75%</span></div>
+        <div class="bar"><i style="width:75%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div class="label"><span>Responsive Design</span><span>85%</span></div>
+        <div class="bar"><i style="width:85%"></i></div>
+      </div>
+
+      <div class="skill">
+        <div class="label"><span>Git & GitHub</span><span>78%</span></div>
+        <div class="bar"><i style="width:78%"></i></div>
+      </div>
+    </div>
+
+    <div class="tools">
+      <div class="section-title">Technologies</div>
+      <div class="tools-list">
+        <div class="chip">HTML5</div>
+        <div class="chip">CSS3</div>
+        <div class="chip">JavaScript</div>
+        <div class="chip">React</div>
+        <div class="chip">Git</div>
+        <div class="chip">Bootstrap</div>
+        <div class="chip">SASS</div>
+        <div class="chip">REST APIs</div>
+      </div>
+    </div>
+
+    <div class="education">
+      <div class="section-title">Education</div>
+      <p>Self-taught Front-End Developer</p>
+      <p style="font-size:13px;color:var(--muted)">Courses: JavaScript, React, Web Development, Responsive Design.</p>
+    </div>
+  </aside>
+
+  <!-- RIGHT -->
+  <section class="right">
+
+    <div class="title">Aman Yadav</div>
+    <div class="subtitle">Front-End Developer & Web Designer</div>
+
+    <div class="summary">
+      Passionate Front-End Developer specializing in creating responsive, user-friendly websites and web applications. I build interactive, pixel-perfect websites with clean, semantic code that work across all devices. Currently available for freelance projects and collaborations.
+    </div>
+
+    <h3>Featured Projects</h3>
+
+    <div class="project">
+      <div class="p-meta">Bridal Makeup Website — Professional Portfolio</div>
+      <p>Complete bridal makeup artist website with elegant design, service showcase, booking system, and responsive gallery. Built with HTML5, CSS3, and JavaScript animations.</p>
+      <a href="https://amanyadav12designer.github.io/bridal.design/" target="_blank" class="project-link">View Live Project</a>
+    </div>
+
+    <div class="project">
+      <div class="p-meta">Clothing Brand E-commerce — Online Store</div>
+      <p>Modern e-commerce website for a clothing brand featuring product catalog, shopping cart, checkout interface, and fully responsive design.</p>
+      <a href="https://amanyadav12designer.github.io/Clothing.Brand/" target="_blank" class="project-link">View Live Project</a>
+    </div>
+
+    <div class="project">
+      <div class="p-meta">Flight Booking Interface — UX-Focused Design</div>
+      <p>Interactive flight booking platform with seat selection, booking forms, and intuitive user interface. Focus on user experience and smooth interactions.</p>
+      <a href="https://amanyadav12designer.github.io/aman.flight_booking/" target="_blank" class="project-link">View Live Project</a>
+    </div>
+
+    <div class="project">
+      <div class="p-meta">Task Management App — React Application</div>
+      <p>React-based task manager with CRUD operations, local storage, and responsive UI components. Built with modern React hooks and state management.</p>
+    </div>
+
+    <h3>Experience</h3>
+    <div class="job">
+      <div class="meta"><strong>Freelance Front-End Developer</strong> — Remote (02/2024 – Present)</div>
+      <ul>
+        <li>Developed responsive websites and web applications for clients across various industries</li>
+        <li>Built interactive features and components using JavaScript and React</li>
+        <li>Transformed design concepts into fully functional, pixel-perfect websites</li>
+        <li>Optimized websites for performance, accessibility, and cross-browser compatibility</li>
+        <li>Managed client projects from concept to deployment with regular communication</li>
+      </ul>
+    </div>
+
+    <h3>What I Offer</h3>
+    <ul style="color:var(--muted)">
+      <li><strong>Custom Website Development:</strong> From concept to fully responsive, interactive websites</li>
+      <li><strong>E-commerce Solutions:</strong> Online stores with shopping cart and payment integration</li>
+      <li><strong>Website Redesign:</strong> Modernizing outdated websites with current design standards</li>
+      <li><strong>Mobile-First Development:</strong> Ensuring perfect functionality across all devices</li>
+      <li><strong>Performance Optimization:</strong> Fast loading, SEO-friendly, clean code</li>
+    </ul>
+
+    <footer>
+      All projects are live and hosted on GitHub. 
+      <a href="https://github.com/amanyadav12designer" target="_blank" style="color:var(--accent)">View Complete Portfolio →</a>
+    </footer>
+
+  </section>
+</main>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
